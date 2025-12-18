@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": "2025-12-18T15:52:29.673624",
+    "input_text": "Network URL: http://192.168.1.6:8501",
+    "output_text": "כתובת רשת: http: //192. 168.1.6: 8501",
+    "source_lang": "en",
+    "target_lang": "he",
+    "translation_time": 0.717,
+    "confidence_score": 0.98,
+    "num_sentences": 1,
+    "beam_width": 5,
+    "device": "cuda",
+    "input_length": 36,
+    "output_length": 37,
+    "word_count": 3
+  },
+  {
+    "timestamp": "2025-12-18T15:52:30.385489",
+    "input_text": "Network URL: http://192.168.1.6:8501",
+    "output_text": "כתובת רשת: http: //192. 168.1.6: 8501",
+    "source_lang": "en",
+    "target_lang": "he",
+    "translation_time": 0.826,
+    "confidence_score": 0.882,
+    "num_sentences": 1,
+    "beam_width": 5,
+    "device": "cuda",
+    "input_length": 36,
+    "output_length": 37,
+    "word_count": 3
+  }
+]
